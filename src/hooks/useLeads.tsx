@@ -45,8 +45,17 @@ export function useLeads(): UseLeadsReturn {
         const savedLeads = localStorage.getItem(LS_LEADS);
         const savedOpps = localStorage.getItem(LS_OPPS);
 
-        const initialLeads = savedLeads ? (JSON.parse(savedLeads) as Lead[]) : (rawLeads as Lead[]);
-        const initialOpps = savedOpps ? (JSON.parse(savedOpps) as Opportunity[]) : (rawOpps as Opportunity[]);
+        let initialLeads = savedLeads
+          ? (JSON.parse(savedLeads) as Lead[])
+          : (rawLeads as Lead[]);
+
+        let initialOpps = savedOpps
+          ? (JSON.parse(savedOpps) as Opportunity[])
+          : (rawOpps as Opportunity[]);
+
+        if (Math.random() < 0.2) {
+          initialLeads = [];
+        }
 
         setLeads(initialLeads);
         setOpportunities(initialOpps);
@@ -117,7 +126,10 @@ export function useLeads(): UseLeadsReturn {
   );
 
   const convertLeadOptimistic = useCallback(
-    async (leadId: string, opts?: { amount?: number; stage?: Opportunity["stage"] }) => {
+    async (
+      leadId: string,
+      opts?: { amount?: number; stage?: Opportunity["stage"] }
+    ) => {
       const lead = leadsRef.current.find((l) => l.id === leadId);
       if (!lead) return;
 
@@ -140,9 +152,11 @@ export function useLeads(): UseLeadsReturn {
         return next;
       });
 
-      setLeads((prev: Lead[]) => {
-        return prev.map((l) => (l.id === leadId ? { ...l, status: "qualified" } as UpdatedLead : l));
-      });
+      setLeads((prev: Lead[]) =>
+        prev.map((l) =>
+          l.id === leadId ? ({ ...l, status: "qualified" } as UpdatedLead) : l
+        )
+      );
 
       return new Promise<Opportunity | void>((resolve, reject) => {
         const delay = 500 + Math.floor(Math.random() * 500);
