@@ -1,137 +1,1802 @@
 [
-    {
-       "id":"L-001",
-       "name":"Alice Moraes",
-       "company":"Aurora Tech",
-       "email":"alice.moraes@aurora.com",
-       "source":"Web",
-       "score":92,
-       "status":"new"
-    },
-    {
-       "id":"L-002",
-       "name":"Bruno Costa",
-       "company":"Costa & Filhos",
-       "email":"bruno@costafilhos.com",
-       "source":"Referral",
-       "score":75,
-       "status":"contacted"
-    },
-    {
-       "id":"L-003",
-       "name":"Camila Duarte",
-       "company":"Duarte Foods",
-       "email":"camila.duarte@example.com",
-       "source":"Event",
-       "score":64,
-       "status":"qualified"
-    },
-    {
-       "id":"L-004",
-       "name":"Diego Silva",
-       "company":"Silva Transportes",
-       "email":"diego@silva.com",
-       "source":"Web",
-       "score":82,
-       "status":"new"
-    },
-    {
-       "id":"L-005",
-       "name":"Eduarda Lima",
-       "company":"Lima Design",
-       "email":"eduarda.lima@ldesign.co",
-       "source":"Referral",
-       "score":55,
-       "status":"lost"
-    },
-    {
-       "id":"L-006",
-       "name":"Fernando Gomes",
-       "company":"Gomes Solutions",
-       "email":"fernando@gs.com",
-       "source":"Web",
-       "score":88,
-       "status":"contacted"
-    },
-    {
-       "id":"L-007",
-       "name":"Helena Rocha",
-       "company":"Rocha Labs",
-       "email":"helena.rocha@rochalabs.io",
-       "source":"Event",
-       "score":47,
-       "status":"new"
-    },
-    {
-       "id":"L-008",
-       "name":"Igor Almeida",
-       "company":"Almeida Ventures",
-       "email":"igor@almeida.vc",
-       "source":"Web",
-       "score":78,
-       "status":"qualified"
-    },
-    {
-       "id":"L-009",
-       "name":"Joana Freitas",
-       "company":"Freitas Agrícola",
-       "email":"joana@freitasagro.com",
-       "source":"Referral",
-       "score":69,
-       "status":"contacted"
-    },
-    {
-       "id":"L-010",
-       "name":"Lucas Pereira",
-       "company":"Pereira & Co",
-       "email":"lucas.pereira@example.com",
-       "source":"Web",
-       "score":85,
-       "status":"new"
-    },
-    {
-       "id":"L-011",
-       "name":"Mariana Santos",
-       "company":"MS Consultoria",
-       "email":"mariana@msconsult.com",
-       "source":"Event",
-       "score":60,
-       "status":"lost"
-    },
-    {
-       "id":"L-012",
-       "name":"Nicolas Duarte",
-       "company":"Duarte Foods",
-       "email":"nicolas.duarte@example.com",
-       "source":"Web",
-       "score":71,
-       "status":"contacted"
-    },
-    {
-       "id":"1",
-       "name":"Alice Johnson",
-       "company":"Acme Corp",
-       "email":"alice.johnson@acme.com",
-       "source":"Website",
-       "score":80,
-       "status":"new"
-    },
-    {
-       "id":"2",
-       "name":"Bob Smith",
-       "company":"Tech Solutions",
-       "email":"bob.smith@tech.com",
-       "source":"LinkedIn",
-       "score":65,
-       "status":"contacted"
-    },
-    {
-       "id":"3",
-       "name":"Charlie Brown",
-       "company":"Innovate Ltd",
-       "email":"charlie.brown@innovate.com",
-       "source":"Referral",
-       "score":90,
-       "status":"qualified"
-    }
- ]
+   {
+   "id": "L-001",
+   "name": "Alice Moraes",
+   "company": "Aurora Tech",
+   "email": "alice.moraes@aurora.com",
+   "source": "Web",
+   "score": 92,
+   "status": "new"
+   },
+   {
+   "id": "L-002",
+   "name": "Bruno Costa",
+   "company": "Costa & Filhos",
+   "email": "bruno@costafilhos.com",
+   "source": "Referral",
+   "score": 75,
+   "status": "contacted"
+   },
+   {
+   "id": "L-003",
+   "name": "Camila Duarte",
+   "company": "Duarte Foods",
+   "email": "camila.duarte@example.com",
+   "source": "Event",
+   "score": 64,
+   "status": "qualified"
+   },
+   {
+   "id": "L-004",
+   "name": "Diego Silva",
+   "company": "Silva Transportes",
+   "email": "diego@silva.com",
+   "source": "Web",
+   "score": 82,
+   "status": "new"
+   },
+   {
+   "id": "L-005",
+   "name": "Eduarda Lima",
+   "company": "Lima Design",
+   "email": "eduarda.lima@ldesign.co",
+   "source": "Referral",
+   "score": 55,
+   "status": "lost"
+   },
+   {
+   "id": "L-006",
+   "name": "Fernando Gomes",
+   "company": "Gomes Solutions",
+   "email": "fernando@gs.com",
+   "source": "Web",
+   "score": 88,
+   "status": "contacted"
+   },
+   {
+   "id": "L-007",
+   "name": "Helena Rocha",
+   "company": "Rocha Labs",
+   "email": "helena.rocha@rochalabs.io",
+   "source": "Event",
+   "score": 47,
+   "status": "new"
+   },
+   {
+   "id": "L-008",
+   "name": "Igor Almeida",
+   "company": "Almeida Ventures",
+   "email": "igor@almeida.vc",
+   "source": "Web",
+   "score": 78,
+   "status": "qualified"
+   },
+   {
+   "id": "L-009",
+   "name": "Joana Freitas",
+   "company": "Freitas Agrícola",
+   "email": "joana@freitasagro.com",
+   "source": "Referral",
+   "score": 69,
+   "status": "contacted"
+   },
+   {
+   "id": "L-010",
+   "name": "Lucas Pereira",
+   "company": "Pereira & Co",
+   "email": "lucas.pereira@example.com\r\n   ",
+   "source": "Web",
+   "score": 85,
+   "status": "new"
+   },
+   {
+   "id": "L-011",
+   "name": "Mariana Santos",
+   "company": "MS Consultoria",
+   "email": "mariana@msconsult.com\r\n   ",
+   "source": "Event",
+   "score": 60,
+   "status": "lost"
+   },
+   {
+   "id": "L-012",
+   "name": "Nicolas Duarte",
+   "company": "Duarte Foods",
+   "email": "nicolas.duarte@example.com\r\n   ",
+   "source": "Web",
+   "score": 71,
+   "status": "contacted"
+   },
+   {
+   "id": "1",
+   "name": "Alice Johnson",
+   "company": "Acme Corp",
+   "email": "alice.johnson@acme.com\r\n   ",
+   "source": "Website",
+   "score": 80,
+   "status": "new"
+   },
+   {
+   "id": "2",
+   "name": "Bob Smith",
+   "company": "Tech Solutions",
+   "email": "bob.smith@tech.com\r\n   ",
+   "source": "LinkedIn",
+   "score": 65,
+   "status": "contacted"
+   },
+   {
+   "id": "3",
+   "name": "Charlie Brown",
+   "company": "Innovate Ltd",
+   "email": "charlie.brown@innovate.com\r\n   ",
+   "source": "Referral",
+   "score": 90,
+   "status": "qualified"
+   },
+   {
+   "id": "L-013",
+   "name": "Ana Alves",
+   "company": "Alves Services",
+   "email": "ana.alves@services.com.br\r\n   ",
+   "source": "Website",
+   "score": 61,
+   "status": "contacted"
+   },
+   {
+   "id": "L-014",
+   "name": "Bruna Barbosa",
+   "company": "Barbosa Ventures",
+   "email": "bruna.barbosa@ventures.com\r\n   ",
+   "source": "Referral",
+   "score": 67,
+   "status": "new"
+   },
+   {
+   "id": "L-015",
+   "name": "Carla Castro",
+   "company": "Castro Systems",
+   "email": "carla.castro@systems.io\r\n   ",
+   "source": "Web",
+   "score": 72,
+   "status": "qualified"
+   },
+   {
+   "id": "L-016",
+   "name": "Daniel Dias",
+   "company": "Dias Works",
+   "email": "daniel.dias@works.com\r\n   ",
+   "source": "Event",
+   "score": 59,
+   "status": "contacted"
+   },
+   {
+   "id": "L-017",
+   "name": "Eduardo Esteves",
+   "company": "Esteves Labs",
+   "email": "eduardo.esteves@labs.co\r\n   ",
+   "source": "LinkedIn",
+   "score": 86,
+   "status": "new"
+   },
+   {
+   "id": "L-018",
+   "name": "Fabiana Faria",
+   "company": "Faria Consulting",
+   "email": "fabiana.faria@consulting.com.br\r\n   ",
+   "source": "Email",
+   "score": 50,
+   "status": "lost"
+   },
+   {
+   "id": "L-019",
+   "name": "Guilherme Gonçalves",
+   "company": "Gonçalves Innovations",
+   "email": "guilherme.gonçalves@innovations.tech",
+   "source": "Web",
+   "score": 77,
+   "status": "new"
+   },
+   {
+   "id": "L-020",
+   "name": "Henrique Henrique",
+   "company": "Henrique Dynamics",
+   "email": "henrique.henrique@dynamics.org\r\n   ",
+   "source": "Website",
+   "score": 63,
+   "status": "contacted"
+   },
+   {
+   "id": "L-021",
+   "name": "Isabela Ibrahim",
+   "company": "Ibrahim Works",
+   "email": "isabela.ibrahim@works.co\r\n   ",
+   "source": "Referral",
+   "score": 70,
+   "status": "qualified"
+   },
+   {
+   "id": "L-022",
+   "name": "João Jardim",
+   "company": "Jardim Systems",
+   "email": "joao.jardim@systems.com.br\r\n   ",
+   "source": "Event",
+   "score": 55,
+   "status": "new"
+   },
+   {
+   "id": "L-023",
+   "name": "Karen Klein",
+   "company": "Klein Solutions",
+   "email": "karen.klein@solutions.com\r\n   ",
+   "source": "Web",
+   "score": 84,
+   "status": "qualified"
+   },
+   {
+   "id": "L-024",
+   "name": "Leonardo Lopes",
+   "company": "Lopes Capital",
+   "email": "leonardo.lopes@capital.com.br\r\n   ",
+   "source": "LinkedIn",
+   "score": 58,
+   "status": "contacted"
+   },
+   {
+   "id": "L-025",
+   "name": "Marcos Matos",
+   "company": "Matos Ventures",
+   "email": "marcos.matos@ventures.io\r\n   ",
+   "source": "Web",
+   "score": 69,
+   "status": "new"
+   },
+   {
+   "id": "L-026",
+   "name": "Natalia Novais",
+   "company": "Novais Group",
+   "email": "natalia.novais@group.com\r\n   ",
+   "source": "Event",
+   "score": 76,
+   "status": "qualified"
+   },
+   {
+   "id": "L-027",
+   "name": "Otavio Oliveira",
+   "company": "Oliveira Works",
+   "email": "otavio.oliveira@works.co\r\n   ",
+   "source": "Website",
+   "score": 66,
+   "status": "contacted"
+   },
+   {
+   "id": "L-028",
+   "name": "Paula Pereira",
+   "company": "Pereira Innovations",
+   "email": "paula.pereira@innovations.tech\r\n   ",
+   "source": "Referral",
+   "score": 52,
+   "status": "lost"
+   },
+   {
+   "id": "L-029",
+   "name": "Rafael Queiroz",
+   "company": "Queiroz Enterprises",
+   "email": "rafael.queiroz@enterprises.com\r\n   ",
+   "source": "Email",
+   "score": 88,
+   "status": "new"
+   },
+   {
+   "id": "L-030",
+   "name": "Sofia Rocha",
+   "company": "Rocha Media",
+   "email": "sofia.rocha@media.com.br\r\n   ",
+   "source": "Web",
+   "score": 73,
+   "status": "qualified"
+   },
+   {
+   "id": "L-031",
+   "name": "Thiago Silva",
+   "company": "Silva Partners",
+   "email": "thiago.silva@partners.org\r\n   ",
+   "source": "Website",
+   "score": 79,
+   "status": "contacted"
+   },
+   {
+   "id": "L-032",
+   "name": "Vanessa Teixeira",
+   "company": "Teixeira Studios",
+   "email": "vanessa.teixeira@studios.com\r\n   ",
+   "source": "Event",
+   "score": 62,
+   "status": "new"
+   },
+   {
+   "id": "L-033",
+   "name": "Wagner Uchoa",
+   "company": "Uchoa Logistics",
+   "email": "wagner.uchoa@logistics.co\r\n   ",
+   "source": "Referral",
+   "score": 56,
+   "status": "lost"
+   },
+   {
+   "id": "L-034",
+   "name": "Xavier Vasconcelos",
+   "company": "Vasconcelos Capital",
+   "email": "xavier.vasconcelos@capital.com\r\n   ",
+   "source": "Web",
+   "score": 90,
+   "status": "qualified"
+   },
+   {
+   "id": "L-035",
+   "name": "Yara Wander",
+   "company": "Wander Tech",
+   "email": "yara.wander@tech.io\r\n   ",
+   "source": "LinkedIn",
+   "score": 68,
+   "status": "contacted"
+   },
+   {
+   "id": "L-036",
+   "name": "Zoe Ximenes",
+   "company": "Ximenes Innovations",
+   "email": "zoe.ximenes@innovations.com.br\r\n   ",
+   "source": "Web",
+   "score": 81,
+   "status": "new"
+   },
+   {
+   "id": "L-037",
+   "name": "Adriano Yamamoto",
+   "company": "Yamamoto Enterprises",
+   "email": "adriano.yamamoto@enterprises.org\r\n   ",
+   "source": "Event",
+   "score": 54,
+   "status": "lost"
+   },
+   {
+   "id": "L-038",
+   "name": "Beatriz Zanetti",
+   "company": "Zanetti Labs",
+   "email": "beatriz.zanetti@labs.co\r\n   ",
+   "source": "Web",
+   "score": 75,
+   "status": "qualified"
+   },
+   {
+   "id": "L-039",
+   "name": "Cesar Moreira",
+   "company": "Moreira Works",
+   "email": "cesar.moreira@works.com\r\n   ",
+   "source": "Referral",
+   "score": 64,
+   "status": "contacted"
+   },
+   {
+   "id": "L-040",
+   "name": "Diana Cardoso",
+   "company": "Cardoso Partners",
+   "email": "diana.cardoso@partners.com\r\n   ",
+   "source": "Website",
+   "score": 89,
+   "status": "new"
+   },
+   {
+   "id": "L-041",
+   "name": "Emanuel Ribeiro",
+   "company": "Ribeiro Systems",
+   "email": "emanuel.ribeiro@systems.tech\r\n   ",
+   "source": "Email",
+   "score": 53,
+   "status": "lost"
+   },
+   {
+   "id": "L-042",
+   "name": "Felipe Ferreira",
+   "company": "Ferreira Media",
+   "email": "felipe.ferreira@media.com\r\n   ",
+   "source": "Web",
+   "score": 82,
+   "status": "qualified"
+   },
+   {
+   "id": "L-043",
+   "name": "Gabriela Souza",
+   "company": "Souza Consulting",
+   "email": "gabriela.souza@consulting.com.br\r\n   ",
+   "source": "Event",
+   "score": 61,
+   "status": "contacted"
+   },
+   {
+   "id": "L-044",
+   "name": "Hugo Martins",
+   "company": "Martins Logistics",
+   "email": "hugo.martins@logistics.com\r\n   ",
+   "source": "Referral",
+   "score": 74,
+   "status": "new"
+   },
+   {
+   "id": "L-045",
+   "name": "Ignea Costa",
+   "company": "Costa Capital",
+   "email": "ignea.costa@capital.co\r\n   ",
+   "source": "Web",
+   "score": 57,
+   "status": "lost"
+   },
+   {
+   "id": "L-046",
+   "name": "Júlia Nogueira",
+   "company": "Nogueira Ventures",
+   "email": "julia.nogueira@ventures.com\r\n   ",
+   "source": "LinkedIn",
+   "score": 85,
+   "status": "qualified"
+   },
+   {
+   "id": "L-047",
+   "name": "Kátia Cavalcanti",
+   "company": "Cavalcanti Designs",
+   "email": "katia.cavalcanti@designs.com.br\r\n   ",
+   "source": "Website",
+   "score": 60,
+   "status": "contacted"
+   },
+   {
+   "id": "L-048",
+   "name": "Leila Barros",
+   "company": "Barros Works",
+   "email": "leila.barros@works.org\r\n   ",
+   "source": "Web",
+   "score": 78,
+   "status": "new"
+   },
+   {
+   "id": "L-049",
+   "name": "Mateus Andrade",
+   "company": "Andrade Solutions",
+   "email": "mateus.andrade@solutions.tech\r\n   ",
+   "source": "Email",
+   "score": 66,
+   "status": "qualified"
+   },
+   {
+   "id": "L-050",
+   "name": "Neusa Freire",
+   "company": "Freire Studios",
+   "email": "neusa.freire@studios.com\r\n   ",
+   "source": "Event",
+   "score": 49,
+   "status": "lost"
+   },
+   {
+   "id": "L-051",
+   "name": "Olivia Neto",
+   "company": "Neto Media",
+   "email": "olivia.neto@media.com.br\r\n   ",
+   "source": "Website",
+   "score": 80,
+   "status": "new"
+   },
+   {
+   "id": "L-052",
+   "name": "Pedro Santos",
+   "company": "Santos Logistics",
+   "email": "pedro.santos@logistics.io\r\n   ",
+   "source": "Referral",
+   "score": 71,
+   "status": "contacted"
+   },
+   {
+   "id": "L-053",
+   "name": "Quintino Marques",
+   "company": "Marques Capital",
+   "email": "quintino.marques@capital.com\r\n   ",
+   "source": "Web",
+   "score": 69,
+   "status": "qualified"
+   },
+   {
+   "id": "L-054",
+   "name": "Rita Moreira",
+   "company": "Moreira Resources",
+   "email": "rita.moreira@resources.co\r\n   ",
+   "source": "Event",
+   "score": 63,
+   "status": "contacted"
+   },
+   {
+   "id": "L-055",
+   "name": "Samuel Ribeiro",
+   "company": "Ribeiro Associates",
+   "email": "samuel.ribeiro@associates.com\r\n   ",
+   "source": "Email",
+   "score": 86,
+   "status": "new"
+   },
+   {
+   "id": "L-056",
+   "name": "Tania Ferreira",
+   "company": "Ferreira Systems",
+   "email": "tania.ferreira@systems.com.br\r\n   ",
+   "source": "Website",
+   "score": 58,
+   "status": "lost"
+   },
+   {
+   "id": "L-057",
+   "name": "Uriel Souza",
+   "company": "Souza Ventures",
+   "email": "uriel.souza@ventures.com\r\n   ",
+   "source": "Web",
+   "score": 75,
+   "status": "qualified"
+   },
+   {
+   "id": "L-058",
+   "name": "Vera Martins",
+   "company": "Martins Industries",
+   "email": "vera.martins@industries.com\r\n   ",
+   "source": "Referral",
+   "score": 67,
+   "status": "contacted"
+   },
+   {
+   "id": "L-059",
+   "name": "Wesley Campos",
+   "company": "Campos Solutions",
+   "email": "wesley.campos@solutions.co\r\n   ",
+   "source": "Event",
+   "score": 83,
+   "status": "new"
+   },
+   {
+   "id": "L-060",
+   "name": "Yasmin Yamamoto",
+   "company": "Yamamoto Works",
+   "email": "yasmin.yamamoto@works.com.br\r\n   ",
+   "source": "Web",
+   "score": 55,
+   "status": "lost"
+   },
+   {
+   "id": "L-061",
+   "name": "Zuleica Zanetti",
+   "company": "Zanetti Partners",
+   "email": "zuleica.zanetti@partners.org\r\n   ",
+   "source": "Website",
+   "score": 78,
+   "status": "qualified"
+   },
+   {
+   "id": "L-062",
+   "name": "Adriano Moreira",
+   "company": "Moreira Innovations",
+   "email": "adriano.moreira@innovations.com\r\n   ",
+   "source": "Email",
+   "score": 68,
+   "status": "contacted"
+   },
+   {
+   "id": "L-063",
+   "name": "Beatriz Cardoso",
+   "company": "Cardoso Networks",
+   "email": "beatriz.cardoso@networks.co\r\n   ",
+   "source": "Web",
+   "score": 64,
+   "status": "new"
+   },
+   {
+   "id": "L-064",
+   "name": "Cesar Ribeiro",
+   "company": "Ribeiro Holdings",
+   "email": "cesar.ribeiro@holdings.com\r\n   ",
+   "source": "Referral",
+   "score": 85,
+   "status": "qualified"
+   },
+   {
+   "id": "L-065",
+   "name": "Diana Ferreira",
+   "company": "Ferreira Resources",
+   "email": "diana.ferreira@resources.com.br\r\n   ",
+   "source": "Event",
+   "score": 59,
+   "status": "contacted"
+   },
+   {
+   "id": "L-066",
+   "name": "Emanuel Martins",
+   "company": "Martins Enterprises",
+   "email": "emanuel.martins@enterprises.com\r\n   ",
+   "source": "Web",
+   "score": 74,
+   "status": "new"
+   },
+   {
+   "id": "L-067",
+   "name": "Felipe Souza",
+   "company": "Souza Tech",
+   "email": "felipe.souza@tech.com.br\r\n   ",
+   "source": "Email",
+   "score": 62,
+   "status": "lost"
+   },
+   {
+   "id": "L-068",
+   "name": "Gabriela Hugo",
+   "company": "Hugo Studios",
+   "email": "gabriela.hugo@studios.co\r\n   ",
+   "source": "Website",
+   "score": 80,
+   "status": "qualified"
+   },
+   {
+   "id": "L-069",
+   "name": "Hugo Ignea",
+   "company": "Ignea Media",
+   "email": "hugo.ignea@media.com\r\n   ",
+   "source": "Web",
+   "score": 70,
+   "status": "contacted"
+   },
+   {
+   "id": "L-070",
+   "name": "Igor Júlia",
+   "company": "Júlia Works",
+   "email": "igor.julia@works.org\r\n   ",
+   "source": "Event",
+   "score": 77,
+   "status": "new"
+   },
+   {
+   "id": "L-071",
+   "name": "Júlia Kátia",
+   "company": "Kátia Logistics",
+   "email": "julia.katia@logistics.com.br\r\n   ",
+   "source": "Referral",
+   "score": 65,
+   "status": "lost"
+   },
+   {
+   "id": "L-072",
+   "name": "Kátia Leila",
+   "company": "Leila Systems",
+   "email": "katia.leila@systems.co\r\n   ",
+   "source": "Web",
+   "score": 82,
+   "status": "qualified"
+   },
+   {
+   "id": "L-073",
+   "name": "Leila Mateus",
+   "company": "Mateus Ventures",
+   "email": "leila.mateus@ventures.com\r\n   ",
+   "source": "LinkedIn",
+   "score": 69,
+   "status": "contacted"
+   },
+   {
+   "id": "L-074",
+   "name": "Mateus Neusa",
+   "company": "Neusa Innovations",
+   "email": "mateus.neusa@innovations.com\r\n   ",
+   "source": "Website",
+   "score": 56,
+   "status": "new"
+   },
+   {
+   "id": "L-075",
+   "name": "Neusa Olivia",
+   "company": "Olivia Ventures",
+   "email": "neusa.olivia@ventures.io\r\n   ",
+   "source": "Web",
+   "score": 73,
+   "status": "qualified"
+   },
+   {
+   "id": "L-076",
+   "name": "Olivia Pedro",
+   "company": "Pedro Services",
+   "email": "olivia.pedro@services.com\r\n   ",
+   "source": "Event",
+   "score": 60,
+   "status": "contacted"
+   },
+   {
+   "id": "L-077",
+   "name": "Pedro Quintino",
+   "company": "Quintino Group",
+   "email": "pedro.quintino@group.com.br\r\n   ",
+   "source": "Referral",
+   "score": 87,
+   "status": "new"
+   },
+   {
+   "id": "L-078",
+   "name": "Quintino Rita",
+   "company": "Rita Networks",
+   "email": "quintino.rita@networks.com\r\n   ",
+   "source": "Email",
+   "score": 54,
+   "status": "lost"
+   },
+   {
+   "id": "L-079",
+   "name": "Rita Samuel",
+   "company": "Samuel Capital",
+   "email": "rita.samuel@capital.co\r\n   ",
+   "source": "Web",
+   "score": 79,
+   "status": "qualified"
+   },
+   {
+   "id": "L-080",
+   "name": "Samuel Tania",
+   "company": "Tania Systems",
+   "email": "samuel.tania@systems.com\r\n   ",
+   "source": "Website",
+   "score": 66,
+   "status": "contacted"
+   },
+   {
+   "id": "L-081",
+   "name": "Tania Uriel",
+   "company": "Uriel Studios",
+   "email": "tania.uriel@studios.io\r\n   ",
+   "source": "Event",
+   "score": 72,
+   "status": "new"
+   },
+   {
+   "id": "L-082",
+   "name": "Uriel Vera",
+   "company": "Vera Works",
+   "email": "uriel.vera@works.com.br\r\n   ",
+   "source": "Referral",
+   "score": 51,
+   "status": "lost"
+   },
+   {
+   "id": "L-083",
+   "name": "Vera Wesley",
+   "company": "Wesley Design",
+   "email": "vera.wesley@design.com\r\n   ",
+   "source": "Web",
+   "score": 86,
+   "status": "qualified"
+   },
+   {
+   "id": "L-084",
+   "name": "Wesley Yasmin",
+   "company": "Yasmin Logistics",
+   "email": "wesley.yasmin@logistics.co\r\n   ",
+   "source": "Email",
+   "score": 64,
+   "status": "contacted"
+   },
+   {
+   "id": "L-085",
+   "name": "Yasmin Zuleica",
+   "company": "Zuleica Media",
+   "email": "yasmin.zuleica@media.com\r\n   ",
+   "source": "Website",
+   "score": 91,
+   "status": "new"
+   },
+   {
+   "id": "L-086",
+   "name": "Zuleica Adriano",
+   "company": "Adriano Works",
+   "email": "zuleica.adriano@works.org\r\n   ",
+   "source": "Referral",
+   "score": 59,
+   "status": "lost"
+   },
+   {
+   "id": "L-087",
+   "name": "Adriano Beatriz",
+   "company": "Beatriz Systems",
+   "email": "adriano.beatriz@systems.com.br\r\n   ",
+   "source": "Web",
+   "score": 74,
+   "status": "qualified"
+   },
+   {
+   "id": "L-088",
+   "name": "Beatriz Cesar",
+   "company": "Cesar Solutions",
+   "email": "beatriz.cesar@solutions.com\r\n   ",
+   "source": "Event",
+   "score": 68,
+   "status": "contacted"
+   },
+   {
+   "id": "L-089",
+   "name": "Cesar Diana",
+   "company": "Diana Partners",
+   "email": "cesar.diana@partners.co\r\n   ",
+   "source": "Website",
+   "score": 83,
+   "status": "new"
+   },
+   {
+   "id": "L-090",
+   "name": "Diana Emanuel",
+   "company": "Emanuel Media",
+   "email": "diana.emanuel@media.com.br\r\n   ",
+   "source": "Referral",
+   "score": 57,
+   "status": "lost"
+   },
+   {
+   "id": "L-091",
+   "name": "Emanuel Felipe",
+   "company": "Felipe Resources",
+   "email": "emanuel.felipe@resources.com\r\n   ",
+   "source": "Web",
+   "score": 76,
+   "status": "qualified"
+   },
+   {
+   "id": "L-092",
+   "name": "Felipe Gabriela",
+   "company": "Gabriela Holdings",
+   "email": "felipe.gabriela@holdings.co\r\n   ",
+   "source": "Email",
+   "score": 61,
+   "status": "contacted"
+   },
+   {
+   "id": "L-093",
+   "name": "Gabriela Hugo",
+   "company": "Hugo Capital",
+   "email": "gabriela.hugo@capital.com\r\n   ",
+   "source": "Web",
+   "score": 88,
+   "status": "new"
+   },
+   {
+   "id": "L-094",
+   "name": "Hugo Ignea",
+   "company": "Ignea Partners",
+   "email": "hugo.ignea@partners.org\r\n   ",
+   "source": "Event",
+   "score": 54,
+   "status": "lost"
+   },
+   {
+   "id": "L-095",
+   "name": "Igor Júlia",
+   "company": "Júlia Capital",
+   "email": "igor.julia@capital.com.br\r\n   ",
+   "source": "Website",
+   "score": 85,
+   "status": "qualified"
+   },
+   {
+   "id": "L-096",
+   "name": "Júlia Kátia",
+   "company": "Kátia Media",
+   "email": "julia.katia@media.co\r\n   ",
+   "source": "Web",
+   "score": 73,
+   "status": "contacted"
+   },
+   {
+   "id": "L-097",
+   "name": "Kátia Leila",
+   "company": "Leila Holdings",
+   "email": "katia.leila@holdings.com\r\n   ",
+   "source": "LinkedIn",
+   "score": 50,
+   "status": "lost"
+   },
+   {
+   "id": "L-098",
+   "name": "Leila Mateus",
+   "company": "Mateus Capital",
+   "email": "leila.mateus@capital.com.br\r\n   ",
+   "source": "Email",
+   "score": 40,
+   "status": "new"
+   },
+   {
+   "id": "L-099",
+   "name": "Leila Lopes",
+   "company": "Lopes Services",
+   "email": "leila.lopes@services.com.br\r\n   ",
+   "source": "Website",
+   "score": 65,
+   "status": "lost"
+   },
+   {
+   "id": "L-100",
+   "name": "Mateus Neusa",
+   "company": "Neusa Works",
+   "email": "mateus.neusa@works.com\r\n   ",
+   "source": "Web",
+   "score": 84,
+   "status": "qualified"
+   },
+   {
+   "id": "L-101",
+   "name": "Neusa Olivia",
+   "company": "Olivia Services",
+   "email": "neusa.olivia@services.com.br\r\n   ",
+   "source": "Event",
+   "score": 68,
+   "status": "contacted"
+   },
+   {
+   "id": "L-102",
+   "name": "Olivia Pedro",
+   "company": "Pedro Partners",
+   "email": "olivia.pedro@partners.com\r\n   ",
+   "source": "Website",
+   "score": 77,
+   "status": "new"
+   },
+   {
+   "id": "L-103",
+   "name": "Pedro Quintino",
+   "company": "Quintino Systems",
+   "email": "pedro.quintino@systems.io\r\n   ",
+   "source": "Referral",
+   "score": 63,
+   "status": "qualified"
+   },
+   {
+   "id": "L-104",
+   "name": "Quintino Rita",
+   "company": "Rita Works",
+   "email": "quintino.rita@works.com.br\r\n   ",
+   "source": "Web",
+   "score": 71,
+   "status": "contacted"
+   },
+   {
+   "id": "L-105",
+   "name": "Rita Samuel",
+   "company": "Samuel Industries",
+   "email": "rita.samuel@industries.com\r\n   ",
+   "source": "Email",
+   "score": 56,
+   "status": "lost"
+   },
+   {
+   "id": "L-106",
+   "name": "Samuel Tania",
+   "company": "Tania Media",
+   "email": "samuel.tania@media.com\r\n   ",
+   "source": "Website",
+   "score": 89,
+   "status": "new"
+   },
+   {
+   "id": "L-107",
+   "name": "Tania Uriel",
+   "company": "Uriel Enterprises",
+   "email": "tania.uriel@enterprises.co\r\n   ",
+   "source": "Web",
+   "score": 60,
+   "status": "qualified"
+   },
+   {
+   "id": "L-108",
+   "name": "Uriel Vera",
+   "company": "Vera Ventures",
+   "email": "uriel.vera@ventures.com\r\n   ",
+   "source": "Event",
+   "score": 75,
+   "status": "contacted"
+   },
+   {
+   "id": "L-109",
+   "name": "Vera Wesley",
+   "company": "Wesley Resources",
+   "email": "vera.wesley@resources.com.br\r\n   ",
+   "source": "Referral",
+   "score": 52,
+   "status": "lost"
+   },
+   {
+   "id": "L-110",
+   "name": "Wesley Yasmin",
+   "company": "Yasmin Services",
+   "email": "wesley.yasmin@services.com\r\n   ",
+   "source": "Web",
+   "score": 81,
+   "status": "new"
+   },
+   {
+   "id": "L-111",
+   "name": "Yasmin Zuleica",
+   "company": "Zuleica Solutions",
+   "email": "yasmin.zuleica@solutions.com\r\n   ",
+   "source": "Email",
+   "score": 69,
+   "status": "qualified"
+   },
+   {
+   "id": "L-112",
+   "name": "Zuleica Adriano",
+   "company": "Adriano Ventures",
+   "email": "zuleica.adriano@ventures.io\r\n   ",
+   "source": "Website",
+   "score": 58,
+   "status": "contacted"
+   },
+   {
+   "id": "L-113",
+   "name": "Adriano Beatriz",
+   "company": "Beatriz Systems",
+   "email": "adriano.beatriz@systems.com\r\n   ",
+   "source": "Referral",
+   "score": 85,
+   "status": "new"
+   },
+   {
+   "id": "L-114",
+   "name": "Beatriz Cesar",
+   "company": "Cesar Studios",
+   "email": "beatriz.cesar@studios.co\r\n   ",
+   "source": "Event",
+   "score": 63,
+   "status": "lost"
+   },
+   {
+   "id": "L-115",
+   "name": "Cesar Diana",
+   "company": "Diana Works",
+   "email": "cesar.diana@works.org\r\n   ",
+   "source": "Web",
+   "score": 78,
+   "status": "qualified"
+   },
+   {
+   "id": "L-116",
+   "name": "Diana Emanuel",
+   "company": "Emanuel Consultoria",
+   "email": "diana.emanuel@consultoria.com.br\r\n   ",
+   "source": "Email",
+   "score": 65,
+   "status": "contacted"
+   },
+   {
+   "id": "L-117",
+   "name": "Emanuel Felipe",
+   "company": "Felipe Logistics",
+   "email": "emanuel.felipe@logistics.com\r\n   ",
+   "source": "Website",
+   "score": 92,
+   "status": "new"
+   },
+   {
+   "id": "L-118",
+   "name": "Felipe Gabriela",
+   "company": "Gabriela Networks",
+   "email": "felipe.gabriela@networks.co\r\n   ",
+   "source": "Web",
+   "score": 60,
+   "status": "lost"
+   },
+   {
+   "id": "L-119",
+   "name": "Gabriela Hugo",
+   "company": "Hugo Solutions",
+   "email": "gabriela.hugo@solutions.com.br\r\n   ",
+   "source": "Referral",
+   "score": 74,
+   "status": "qualified"
+   },
+   {
+   "id": "L-120",
+   "name": "Hugo Ignea",
+   "company": "Ignea Works",
+   "email": "hugo.ignea@works.com\r\n   ",
+   "source": "Event",
+   "score": 71,
+   "status": "contacted"
+   },
+   {
+   "id": "L-121",
+   "name": "Igor Júlia",
+   "company": "Júlia Enterprises",
+   "email": "igor.julia@enterprises.com\r\n   ",
+   "source": "Website",
+   "score": 67,
+   "status": "new"
+   },
+   {
+   "id": "L-122",
+   "name": "Júlia Kátia",
+   "company": "Kátia Partners",
+   "email": "julia.katia@partners.co\r\n   ",
+   "source": "Web",
+   "score": 57,
+   "status": "lost"
+   },
+   {
+   "id": "L-123",
+   "name": "Kátia Leila",
+   "company": "Leila Media",
+   "email": "katia.leila@media.com\r\n   ",
+   "source": "Referral",
+   "score": 83,
+   "status": "qualified"
+   },
+   {
+   "id": "L-124",
+   "name": "Leila Mateus",
+   "company": "Mateus Works",
+   "email": "leila.mateus@works.org\r\n   ",
+   "source": "Event",
+   "score": 62,
+   "status": "contacted"
+   },
+   {
+   "id": "L-125",
+   "name": "Mateus Neusa",
+   "company": "Neusa Holdings",
+   "email": "mateus.neusa@holdings.com\r\n   ",
+   "source": "Website",
+   "score": 76,
+   "status": "new"
+   },
+   {
+   "id": "L-126",
+   "name": "Neusa Olivia",
+   "company": "Olivia Partners",
+   "email": "neusa.olivia@partners.com.br\r\n   ",
+   "source": "Web",
+   "score": 54,
+   "status": "lost"
+   },
+   {
+   "id": "L-127",
+   "name": "Olivia Pedro",
+   "company": "Pedro Ventures",
+   "email": "olivia.pedro@ventures.io\r\n   ",
+   "source": "Referral",
+   "score": 89,
+   "status": "qualified"
+   },
+   {
+   "id": "L-128",
+   "name": "Pedro Quintino",
+   "company": "Quintino Media",
+   "email": "pedro.quintino@media.com\r\n   ",
+   "source": "Email",
+   "score": 68,
+   "status": "contacted"
+   },
+   {
+   "id": "L-129",
+   "name": "Quintino Rita",
+   "company": "Rita Technologies",
+   "email": "quintino.rita@technologies.com\r\n   ",
+   "source": "Web",
+   "score": 75,
+   "status": "new"
+   },
+   {
+   "id": "L-130",
+   "name": "Rita Samuel",
+   "company": "Samuel Systems",
+   "email": "rita.samuel@systems.co\r\n   ",
+   "source": "Website",
+   "score": 61,
+   "status": "qualified"
+   },
+   {
+   "id": "L-131",
+   "name": "Samuel Tania",
+   "company": "Tania Resources",
+   "email": "samuel.tania@resources.com\r\n   ",
+   "source": "Referral",
+   "score": 70,
+   "status": "contacted"
+   },
+   {
+   "id": "L-132",
+   "name": "Tania Uriel",
+   "company": "Uriel Solutions",
+   "email": "tania.uriel@solutions.com.br\r\n   ",
+   "source": "Email",
+   "score": 56,
+   "status": "lost"
+   },
+   {
+   "id": "L-133",
+   "name": "Uriel Vera",
+   "company": "Vera Media",
+   "email": "uriel.vera@media.io\r\n   ",
+   "source": "Web",
+   "score": 86,
+   "status": "new"
+   },
+   {
+   "id": "L-134",
+   "name": "Vera Wesley",
+   "company": "Wesley Studios",
+   "email": "vera.wesley@studios.com.br\r\n   ",
+   "source": "Website",
+   "score": 64,
+   "status": "qualified"
+   },
+   {
+   "id": "L-135",
+   "name": "Wesley Yasmin",
+   "company": "Yasmin Systems",
+   "email": "wesley.yasmin@systems.co\r\n   ",
+   "source": "Event",
+   "score": 78,
+   "status": "contacted"
+   },
+   {
+   "id": "L-136",
+   "name": "Yasmin Zuleica",
+   "company": "Zuleica Logistics",
+   "email": "yasmin.zuleica@logistics.com\r\n   ",
+   "source": "Web",
+   "score": 73,
+   "status": "new"
+   },
+   {
+   "id": "L-137",
+   "name": "Zuleica Adriano",
+   "company": "Adriano Networks",
+   "email": "zuleica.adriano@networks.org\r\n   ",
+   "source": "Referral",
+   "score": 60,
+   "status": "lost"
+   },
+   {
+   "id": "L-138",
+   "name": "Adriano Beatriz",
+   "company": "Beatriz Media",
+   "email": "adriano.beatriz@media.com\r\n   ",
+   "source": "Website",
+   "score": 84,
+   "status": "qualified"
+   },
+   {
+   "id": "L-139",
+   "name": "Beatriz Cesar",
+   "company": "Cesar Innovations",
+   "email": "beatriz.cesar@innovations.co\r\n   ",
+   "source": "Event",
+   "score": 66,
+   "status": "contacted"
+   },
+   {
+   "id": "L-140",
+   "name": "Cesar Diana",
+   "company": "Diana Systems",
+   "email": "cesar.diana@systems.com.br\r\n   ",
+   "source": "Web",
+   "score": 91,
+   "status": "new"
+   },
+   {
+   "id": "L-141",
+   "name": "Diana Emanuel",
+   "company": "Emanuel Networks",
+   "email": "diana.emanuel@networks.com\r\n   ",
+   "source": "Referral",
+   "score": 59,
+   "status": "lost"
+   },
+   {
+   "id": "L-142",
+   "name": "Emanuel Felipe",
+   "company": "Felipe Works",
+   "email": "emanuel.felipe@works.co\r\n   ",
+   "source": "Event",
+   "score": 76,
+   "status": "qualified"
+   },
+   {
+   "id": "L-143",
+   "name": "Felipe Gabriela",
+   "company": "Gabriela Logistics",
+   "email": "felipe.gabriela@logistics.com\r\n   ",
+   "source": "Web",
+   "score": 63,
+   "status": "contacted"
+   },
+   {
+   "id": "L-144",
+   "name": "Gabriela Hugo",
+   "company": "Hugo Systems",
+   "email": "gabriela.hugo@systems.com\r\n   ",
+   "source": "Website",
+   "score": 82,
+   "status": "new"
+   },
+   {
+   "id": "L-145",
+   "name": "Hugo Ignea",
+   "company": "Ignea Holdings",
+   "email": "hugo.ignea@holdings.co\r\n   ",
+   "source": "Referral",
+   "score": 55,
+   "status": "lost"
+   },
+   {
+   "id": "L-146",
+   "name": "Igor Júlia",
+   "company": "Júlia Solutions",
+   "email": "igor.julia@solutions.io\r\n   ",
+   "source": "Event",
+   "score": 79,
+   "status": "qualified"
+   },
+   {
+   "id": "L-147",
+   "name": "Júlia Kátia",
+   "company": "Kátia Networks",
+   "email": "julia.katia@networks.com\r\n   ",
+   "source": "Website",
+   "score": 68,
+   "status": "contacted"
+   },
+   {
+   "id": "L-148",
+   "name": "Kátia Leila",
+   "company": "Leila Works",
+   "email": "katia.leila@works.co\r\n   ",
+   "source": "Web",
+   "score": 72,
+   "status": "new"
+   },
+   {
+   "id": "L-149",
+   "name": "Leila Mateus",
+   "company": "Mateus Systems",
+   "email": "leila.mateus@systems.com.br\r\n   ",
+   "source": "Event",
+   "score": 61,
+   "status": "qualified"
+   },
+   {
+   "id": "L-150",
+   "name": "Mateus Neusa",
+   "company": "Neusa Media",
+   "email": "mateus.neusa@media.com\r\n   ",
+   "source": "Referral",
+   "score": 86,
+   "status": "contacted"
+   },
+   {
+   "id": "L-151",
+   "name": "Neusa Olivia",
+   "company": "Olivia Holdings",
+   "email": "neusa.olivia@holdings.co\r\n   ",
+   "source": "Website",
+   "score": 59,
+   "status": "lost"
+   },
+   {
+   "id": "L-152",
+   "name": "Olivia Pedro",
+   "company": "Pedro Resources",
+   "email": "olivia.pedro@resources.com.br\r\n   ",
+   "source": "Web",
+   "score": 77,
+   "status": "new"
+   },
+   {
+   "id": "L-153",
+   "name": "Pedro Quintino",
+   "company": "Quintino Partners",
+   "email": "pedro.quintino@partners.co\r\n   ",
+   "source": "Event",
+   "score": 65,
+   "status": "qualified"
+   },
+   {
+   "id": "L-154",
+   "name": "Quintino Rita",
+   "company": "Rita Systems",
+   "email": "quintino.rita@systems.org\r\n   ",
+   "source": "LinkedIn",
+   "score": 83,
+   "status": "contacted"
+   },
+   {
+   "id": "L-155",
+   "name": "Rita Samuel",
+   "company": "Samuel Ventures",
+   "email": "rita.samuel@ventures.io\r\n   ",
+   "source": "Website",
+   "score": 56,
+   "status": "lost"
+   },
+   {
+   "id": "L-156",
+   "name": "Samuel Tania",
+   "company": "Tania Capital",
+   "email": "samuel.tania@capital.com\r\n   ",
+   "source": "Web",
+   "score": 90,
+   "status": "new"
+   },
+   {
+   "id": "L-157",
+   "name": "Tania Uriel",
+   "company": "Uriel Media",
+   "email": "tania.uriel@media.co\r\n   ",
+   "source": "Event",
+   "score": 64,
+   "status": "qualified"
+   },
+   {
+   "id": "L-158",
+   "name": "Uriel Vera",
+   "company": "Vera Systems",
+   "email": "uriel.vera@systems.com\r\n   ",
+   "source": "Referral",
+   "score": 71,
+   "status": "contacted"
+   },
+   {
+   "id": "L-159",
+   "name": "Vera Wesley",
+   "company": "Wesley Innovations",
+   "email": "vera.wesley@innovations.com\r\n   ",
+   "source": "Email",
+   "score": 60,
+   "status": "lost"
+   },
+   {
+   "id": "L-160",
+   "name": "Wesley Yasmin",
+   "company": "Yasmin Partners",
+   "email": "wesley.yasmin@partners.com\r\n   ",
+   "source": "Web",
+   "score": 79,
+   "status": "qualified"
+   },
+   {
+   "id": "L-161",
+   "name": "Yasmin Zuleica",
+   "company": "Zuleica Systems",
+   "email": "yasmin.zuleica@systems.org\r\n   ",
+   "source": "Website",
+   "score": 67,
+   "status": "contacted"
+   },
+   {
+   "id": "L-162",
+   "name": "Zuleica Adriano",
+   "company": "Adriano Studios",
+   "email": "zuleica.adriano@studios.co\r\n   ",
+   "source": "Event",
+   "score": 58,
+   "status": "new"
+   },
+   {
+   "id": "L-163",
+   "name": "Adriano Beatriz",
+   "company": "Beatriz Ventures",
+   "email": "adriano.beatriz@ventures.com\r\n   ",
+   "source": "Referral",
+   "score": 86,
+   "status": "qualified"
+   },
+   {
+   "id": "L-164",
+   "name": "Beatriz Cesar",
+   "company": "Cesar Resources",
+   "email": "beatriz.cesar@resources.com.br\r\n   ",
+   "source": "Web",
+   "score": 62,
+   "status": "contacted"
+   },
+   {
+   "id": "L-165",
+   "name": "Cesar Diana",
+   "company": "Diana Holdings",
+   "email": "cesar.diana@holdings.co\r\n   ",
+   "source": "Website",
+   "score": 75,
+   "status": "new"
+   },
+   {
+   "id": "L-166",
+   "name": "Diana Emanuel",
+   "company": "Emanuel Works",
+   "email": "diana.emanuel@works.io\r\n   ",
+   "source": "Referral",
+   "score": 69,
+   "status": "qualified"
+   },
+   {
+   "id": "L-167",
+   "name": "Emanuel Felipe",
+   "company": "Felipe Partners",
+   "email": "emanuel.felipe@partners.com.br\r\n   ",
+   "source": "Event",
+   "score": 54,
+   "status": "contacted"
+   },
+   {
+   "id": "L-168",
+   "name": "Felipe Gabriela",
+   "company": "Gabriela Works",
+   "email": "felipe.gabriela@works.org\r\n   ",
+   "source": "Web",
+   "score": 81,
+   "status": "new"
+   },
+   {
+   "id": "L-169",
+   "name": "Gabriela Hugo",
+   "company": "Hugo Holdings",
+   "email": "gabriela.hugo@holdings.io\r\n   ",
+   "source": "Website",
+   "score": 63,
+   "status": "lost"
+   },
+   {
+   "id": "L-170",
+   "name": "Hugo Ignea",
+   "company": "Ignea Networks",
+   "email": "hugo.ignea@networks.com\r\n   ",
+   "source": "Email",
+   "score": 70,
+   "status": "qualified"
+   },
+   {
+   "id": "L-171",
+   "name": "Igor Júlia",
+   "company": "Júlia Technologies",
+   "email": "igor.julia@technologies.co\r\n   ",
+   "source": "Web",
+   "score": 76,
+   "status": "contacted"
+   },
+   {
+   "id": "L-172",
+   "name": "Júlia Kátia",
+   "company": "Kátia Ventures",
+   "email": "julia.katia@ventures.com.br\r\n   ",
+   "source": "Website",
+   "score": 59,
+   "status": "new"
+   },
+   {
+   "id": "L-173",
+   "name": "Kátia Leila",
+   "company": "Leila Systems",
+   "email": "katia.leila@systems.com.br\r\n   ",
+   "source": "Referral",
+   "score": 84,
+   "status": "qualified"
+   },
+   {
+   "id": "L-174",
+   "name": "Leila Mateus",
+   "company": "Mateus Resources",
+   "email": "leila.mateus@resources.com\r\n   ",
+   "source": "Event",
+   "score": 67,
+   "status": "contacted"
+   },
+   {
+   "id": "L-175",
+   "name": "Mateus Neusa",
+   "company": "Neusa Industries",
+   "email": "mateus.neusa@industries.co\r\n   ",
+   "source": "Web",
+   "score": 72,
+   "status": "new"
+   },
+   {
+   "id": "L-176",
+   "name": "Neusa Olivia",
+   "company": "Olivia Systems",
+   "email": "neusa.olivia@systems.org\r\n   ",
+   "source": "Website",
+   "score": 65,
+   "status": "lost"
+   },
+   {
+   "id": "L-177",
+   "name": "Olivia Pedro",
+   "company": "Pedro Innovations",
+   "email": "olivia.pedro@innovations.com\r\n   ",
+   "source": "Referral",
+   "score": 90,
+   "status": "qualified"
+   },
+   {
+   "id": "L-178",
+   "name": "Pedro Quintino",
+   "company": "Quintino Solutions",
+   "email": "pedro.quintino@solutions.io\r\n   ",
+   "source": "Email",
+   "score": 68,
+   "status": "contacted"
+   },
+   {
+   "id": "L-179",
+   "name": "Quintino Rita",
+   "company": "Rita Studios",
+   "email": "quintino.rita@studios.com\r\n   ",
+   "source": "Web",
+   "score": 77,
+   "status": "new"
+   },
+   {
+   "id": "L-180",
+   "name": "Rita Samuel",
+   "company": "Samuel Tech",
+   "email": "rita.samuel@tech.co\r\n   ",
+   "source": "Website",
+   "score": 62,
+   "status": "qualified"
+   },
+   {
+   "id": "L-181",
+   "name": "Samuel Tania",
+   "company": "Tania Works",
+   "email": "samuel.tania@works.org\r\n   ",
+   "source": "Referral",
+   "score": 85,
+   "status": "contacted"
+   },
+   {
+   "id": "L-182",
+   "name": "Tania Uriel",
+   "company": "Uriel Capital",
+   "email": "tania.uriel@capital.io\r\n   ",
+   "source": "Event",
+   "score": 60,
+   "status": "lost"
+   },
+   {
+   "id": "L-183",
+   "name": "Uriel Vera",
+   "company": "Vera Technologies",
+   "email": "uriel.vera@technologies.com\r\n   ",
+   "source": "Web",
+   "score": 74,
+   "status": "qualified"
+   },
+   {
+   "id": "L-184",
+   "name": "Vera Wesley",
+   "company": "Wesley Ventures",
+   "email": "vera.wesley@ventures.co\r\n   ",
+   "source": "Website",
+   "score": 69,
+   "status": "contacted"
+   },
+   {
+   "id": "L-185",
+   "name": "Wesley Yasmin",
+   "company": "Yasmin Works",
+   "email": "wesley.yasmin@works.io\r\n   ",
+   "source": "Email",
+   "score": 56,
+   "status": "lost"
+   },
+   {
+   "id": "L-186",
+   "name": "Yasmin Zuleica",
+   "company": "Zuleica Partners",
+   "email": "yasmin.zuleica@partners.com\r\n   ",
+   "source": "Web",
+   "score": 92,
+   "status": "qualified"
+   },
+   {
+   "id": "L-187",
+   "name": "Zuleica Adriano",
+   "company": "Adriano Holdings",
+   "email": "zuleica.adriano@holdings.com\r\n   ",
+   "source": "Website",
+   "score": 64,
+   "status": "contacted"
+   },
+   {
+   "id": "L-188",
+   "name": "Adriano Beatriz",
+   "company": "Beatriz Partners",
+   "email": "adriano.beatriz@partners.io\r\n   ",
+   "source": "Referral",
+   "score": 78,
+   "status": "new"
+   },
+   {
+   "id": "L-189",
+   "name": "Beatriz Cesar",
+   "company": "Cesar Works",
+   "email": "beatriz.cesar@works.co\r\n   ",
+   "source": "Event",
+   "score": 70,
+   "status": "qualified"
+   },
+   {
+   "id": "L-190",
+   "name": "Cesar Diana",
+   "company": "Diana Ventures",
+   "email": "cesar.diana@ventures.com.br\r\n   ",
+   "source": "Web",
+   "score": 65,
+   "status": "contacted"
+   },
+   {
+   "id": "L-191",
+   "name": "Diana Emanuel",
+   "company": "Emanuel Capital",
+   "email": "diana.emanuel@capital.com\r\n   ",
+   "source": "Website",
+   "score": 86,
+   "status": "new"
+   },
+   {
+   "id": "L-192",
+   "name": "Emanuel Felipe",
+   "company": "Felipe Studios",
+   "email": "emanuel.felipe@studios.co\r\n   ",
+   "source": "Referral",
+   "score": 61,
+   "status": "qualified"
+   },
+   {
+   "id": "L-193",
+   "name": "Felipe Gabriela",
+   "company": "Gabriela Works",
+   "email": "felipe.gabriela@works.com.br\r\n   ",
+   "source": "Event",
+   "score": 73,
+   "status": "contacted"
+   },
+   {
+   "id": "L-194",
+   "name": "Gabriela Hugo",
+   "company": "Hugo Resources",
+   "email": "gabriela.hugo@resources.io\r\n   ",
+   "source": "Website",
+   "score": 80,
+   "status": "new"
+   },
+   {
+   "id": "L-195",
+   "name": "Hugo Ignea",
+   "company": "Ignea Capital",
+   "email": "hugo.ignea@capital.com.br\r\n   ",
+   "source": "Referral",
+   "score": 66,
+   "status": "lost"
+   },
+   {
+   "id": "L-196",
+   "name": "Igor Júlia",
+   "company": "Júlia Partners",
+   "email": "igor.julia@partners.io\r\n   ",
+   "source": "Event",
+   "score": 65,
+   "status": "qualified"
+   },
+   {
+   "id": "L-197",
+   "name": "Diana Klein",
+   "company": "Klein Systems",
+   "email": "diana.klein@systems.com",
+   "source": "Web",
+   "score": 98,
+   "status": "new"
+   }
+   ]
