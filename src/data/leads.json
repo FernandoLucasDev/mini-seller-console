@@ -1,0 +1,137 @@
+[
+    {
+       "id":"L-001",
+       "name":"Alice Moraes",
+       "company":"Aurora Tech",
+       "email":"alice.moraes@aurora.com",
+       "source":"Web",
+       "score":92,
+       "status":"new"
+    },
+    {
+       "id":"L-002",
+       "name":"Bruno Costa",
+       "company":"Costa & Filhos",
+       "email":"bruno@costafilhos.com",
+       "source":"Referral",
+       "score":75,
+       "status":"contacted"
+    },
+    {
+       "id":"L-003",
+       "name":"Camila Duarte",
+       "company":"Duarte Foods",
+       "email":"camila.duarte@example.com",
+       "source":"Event",
+       "score":64,
+       "status":"qualified"
+    },
+    {
+       "id":"L-004",
+       "name":"Diego Silva",
+       "company":"Silva Transportes",
+       "email":"diego@silva.com",
+       "source":"Web",
+       "score":82,
+       "status":"new"
+    },
+    {
+       "id":"L-005",
+       "name":"Eduarda Lima",
+       "company":"Lima Design",
+       "email":"eduarda.lima@ldesign.co",
+       "source":"Referral",
+       "score":55,
+       "status":"lost"
+    },
+    {
+       "id":"L-006",
+       "name":"Fernando Gomes",
+       "company":"Gomes Solutions",
+       "email":"fernando@gs.com",
+       "source":"Web",
+       "score":88,
+       "status":"contacted"
+    },
+    {
+       "id":"L-007",
+       "name":"Helena Rocha",
+       "company":"Rocha Labs",
+       "email":"helena.rocha@rochalabs.io",
+       "source":"Event",
+       "score":47,
+       "status":"new"
+    },
+    {
+       "id":"L-008",
+       "name":"Igor Almeida",
+       "company":"Almeida Ventures",
+       "email":"igor@almeida.vc",
+       "source":"Web",
+       "score":78,
+       "status":"qualified"
+    },
+    {
+       "id":"L-009",
+       "name":"Joana Freitas",
+       "company":"Freitas Agrícola",
+       "email":"joana@freitasagro.com",
+       "source":"Referral",
+       "score":69,
+       "status":"contacted"
+    },
+    {
+       "id":"L-010",
+       "name":"Lucas Pereira",
+       "company":"Pereira & Co",
+       "email":"lucas.pereira@example.com",
+       "source":"Web",
+       "score":85,
+       "status":"new"
+    },
+    {
+       "id":"L-011",
+       "name":"Mariana Santos",
+       "company":"MS Consultoria",
+       "email":"mariana@msconsult.com",
+       "source":"Event",
+       "score":60,
+       "status":"lost"
+    },
+    {
+       "id":"L-012",
+       "name":"Nicolas Duarte",
+       "company":"Duarte Foods",
+       "email":"nicolas.duarte@example.com",
+       "source":"Web",
+       "score":71,
+       "status":"contacted"
+    },
+    {
+       "id":"1",
+       "name":"Alice Johnson",
+       "company":"Acme Corp",
+       "email":"alice.johnson@acme.com",
+       "source":"Website",
+       "score":80,
+       "status":"new"
+    },
+    {
+       "id":"2",
+       "name":"Bob Smith",
+       "company":"Tech Solutions",
+       "email":"bob.smith@tech.com",
+       "source":"LinkedIn",
+       "score":65,
+       "status":"contacted"
+    },
+    {
+       "id":"3",
+       "name":"Charlie Brown",
+       "company":"Innovate Ltd",
+       "email":"charlie.brown@innovate.com",
+       "source":"Referral",
+       "score":90,
+       "status":"qualified"
+    }
+ ]

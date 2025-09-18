@@ -1,0 +1,48 @@
+[
+    {
+      "id": "O-1001",
+      "name": "Acme Corp - New Website",
+      "accountName": "Acme Corp",
+      "stage": "prospecting",
+      "amount": 15000,
+      "fromLeadId": "3",
+      "createdAt": "2025-08-01T10:00:00.000Z"
+    },
+    {
+      "id": "O-1002",
+      "name": "Tech Solutions - Infra",
+      "accountName": "Tech Solutions",
+      "stage": "negotiation",
+      "amount": 32000,
+      "fromLeadId": "7",
+      "createdAt": "2025-08-05T14:30:00.000Z"
+    },
+    {
+      "id": "O-1003",
+      "name": "Innovate Ltd - Pilot",
+      "accountName": "Innovate Ltd",
+      "stage": "closed_won",
+      "amount": 8000,
+      "fromLeadId": "12",
+      "createdAt": "2025-08-15T09:20:00.000Z"
+    },
+    {
+      "id": "O-1004",
+      "name": "Green Fields - Integration",
+      "accountName": "Green Fields",
+      "stage": "closed_lost",
+      "amount": 0,
+      "fromLeadId": "5",
+      "createdAt": "2025-09-01T11:45:00.000Z"
+    },
+    {
+      "id": "O-1005",
+      "name": "BlueWave - Support",
+      "accountName": "BlueWave",
+      "stage": "prospecting",
+      "amount": 4500,
+      "fromLeadId": "9",
+      "createdAt": "2025-09-10T08:10:00.000Z"
+    }
+  ]
+  
